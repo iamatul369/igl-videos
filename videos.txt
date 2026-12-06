@@ -1,0 +1,10 @@
+# India's Got Latent Parody — Video Pool
+# Add one YouTube URL per line. Blank lines and lines starting with # are ignored.
+# Supports: youtube.com/watch, youtu.be, youtube.com/shorts
+
+https://youtu.be/OA-17PS-82U
+https://www.youtube.com/shorts/lc7PI2QHQaM
+https://youtube.com/shorts/F3MdsdVmaHQ
+https://youtube.com/shorts/O2F-trPEuiM
+https://youtube.com/shorts/PcyE9UxOrTM
+https://youtube.com/shorts/dK1csl1gQbQ
